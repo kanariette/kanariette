@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **kanariette/kanariette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+[![Kana's GitHub stats](https://github-stats-extended.vercel.app/api?username=kanariette&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)](https://github.com/stats-organization/github-stats-extended)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=kanariette&theme=catppuccin-mocha&locale=ko&timezone=Asia%2FSeoul&date_format=%5BY.%5Dn.j)](https://git.io/streak-stats)
