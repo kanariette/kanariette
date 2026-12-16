@@ -6,6 +6,8 @@
 
 - 👨‍💻 All of my projects are available at **[https://dev.kanariette.me](https://dev.kanariette.me)**
 
-[![Kana's GitHub stats](https://github-stats-extended.vercel.app/api?username=kanariette&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=kanariette&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=kanariette&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=kanariette&theme=catppuccin-mocha)](https://git.io/streak-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=kanariette&langs_count=4&disable_animations=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api/top-langs?username=kanariette&langs_count=4&disable_animations=true&theme=catppuccin_mocha)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/wakatime?username=2cd1c5cf-8741-457a-bd14-2adbc8b7e5fb&custom_title=WakaTime%20Stats&langs_count=6&disable_animations=true&theme=catppuccin_mocha)](https://wakatime.com/@2cd1c5cf-8741-457a-bd14-2adbc8b7e5fb)
